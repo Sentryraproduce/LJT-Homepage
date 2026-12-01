@@ -9,7 +9,7 @@ redirect_from:
 
 ## About
 
-I am a first-year Ph.D. candidate at the [HKUST NLP Group](https://nist.hkust.edu.hk/), where I am advised by Professor Junxian He. My research focuses on natural language processing and machine learning. I completed my B.Eng. degree at Shanghai Jiao Tong University (SJTU) and graduated in June 2024.
+I am a first-year Ph.D. candidate at the HKUST NLP Group, where I am advised by Professor Junxian He. My research focuses on natural language processing and machine learning. I completed my B.Eng. degree at Shanghai Jiao Tong University (SJTU) and graduated in June 2024.
 
 My research interests include:
 
